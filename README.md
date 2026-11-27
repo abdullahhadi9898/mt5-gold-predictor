@@ -29,3 +29,15 @@ Run the Jupyter Notebooks in `src/` in order (`01...` then `02...`) to generate 
 
 ### 2. Start the Live Worker (The Engine)
 Open a terminal and run the background prediction script:
+
+## 📸 Dashboard Preview
+<img width="671" height="401" alt="Screenshot 2026-11-27 175158" src="https://github.com/user-attachments/assets/7ec4dcd6-4bf8-45e1-b644-c7013b50a093" />
+
+**Real-time KPIs and AI Signals:**
+<img width="671" height="322" alt="Screenshot 2026-11-27 175208" src="https://github.com/user-attachments/assets/b1f444bc-9555-4f44-8c63-4190254bb367" />
+
+**Interactive Charts and Live Logs:**
+<img width="703" height="275" alt="Screenshot 2026-11-27 175215" src="https://github.com/user-attachments/assets/7a299e21-3764-4200-9891-1f6218c4f520" />
+<img width="671" height="322" alt="Screenshot 2026-11-27 175208" src="https://github.com/user-attachments/assets/ec0a4ba8-92da-497f-966c-f1e3ca613fc4" />
+
+
